@@ -32,4 +32,6 @@ class OpenAIAPI {
         }
     }
 }
-module.exports = { OpenAIAPI };
+// module.exports = { OpenAIAPI };
+
+export default OpenAIAPI

@@ -38,4 +38,8 @@ npm install express openai dotenv
 
 To automatically restart our server on changes, let’s install Nodemon as a development dependency: `pnpm add -D nodemon`
 
-
+Create a `.env` file. Your .env file should store your OpenAI API key.
+```
+PORT=5000
+OPENAI_API_KEY=your_openai_api_key_here
+```

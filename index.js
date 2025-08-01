@@ -3,7 +3,7 @@ import dotenv from 'dotenv';
 import express from 'express';
 import OpenAI from 'openai';
 import path from 'path'
-import { OpenAIAPI } from './openai.js';
+import OpenAIAPI from './openai.js';
 
 console.log(__dirname);
 console.log(__filename);
